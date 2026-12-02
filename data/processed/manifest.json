@@ -1,0 +1,10 @@
+{
+  "dataset": "JatinkInnovision/Anthropometry_Ergonomics",
+  "source_file": "data/raw/anthropomatery_ver1.jsonl",
+  "source_url": "https://huggingface.co/datasets/JatinkInnovision/Anthropometry_Ergonomics",
+  "license": "Apache-2.0 (upstream dataset card)",
+  "selection": "Rows matching the explicit relevance terms in prepare_dataset.py; original answers retained verbatim.",
+  "seed": 42,
+  "train_rows": 93,
+  "validation_rows": 10
+}

@@ -1,0 +1,8 @@
+opencv-python==4.11.0.86
+mediapipe==0.10.21
+numpy==1.26.4
+customtkinter==6.0.0
+Pillow==11.3.0
+requests==2.34.2
+winotify==1.1.0
+screen-brightness-control==0.27.2

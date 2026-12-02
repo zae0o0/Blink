@@ -1,0 +1,9 @@
+# Install in a Linux CUDA training environment. Gemma 4 support needs current
+# Transformers; CUDA PyTorch should be installed for that environment's CUDA.
+torch
+transformers>=5.0.0
+accelerate
+datasets
+trl
+peft
+bitsandbytes
